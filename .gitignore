@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+node_modules/
+frontend/dist/
+backend/uploads/
+backend/heatmaps/
+backend/leafguard.db
+backend/models/*.keras
+backend/models/*.backup*
+*.log
+*.txt
+*.bak
+*.backup*
+*.zip
+*backup*
+*before-stitch*
+*layout-backup*

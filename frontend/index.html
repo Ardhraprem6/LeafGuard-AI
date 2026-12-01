@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html class="dark" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LeafGuard AI 2.0 — Bio-Inference System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-container": "#03c6b2",
+              "on-error-container": "#ffdad6",
+              surface: "#0d1510",
+              "surface-variant": "#2e3731",
+              "on-surface-variant": "#bccbb9",
+              "on-background": "#dce5dc",
+              background: "#0d1510",
+              "primary-container": "#22c55e",
+              "on-primary-container": "#004b1e",
+              error: "#ffb4ab",
+              outline: "#869585",
+              "surface-container-high": "#242c26",
+              "surface-container": "#19211c",
+              "tertiary-container": "#ff8892",
+              "surface-container-lowest": "#08100b",
+              "surface-container-low": "#151d18",
+              tertiary: "#ffb3b7",
+              secondary: "#44e2cd",
+              "on-error": "#690005",
+              "on-primary": "#003915",
+              "outline-variant": "#3d4a3d",
+              "surface-container-highest": "#2e3731",
+              "on-surface": "#dce5dc",
+              "error-container": "#93000a",
+              primary: "#4be277"
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              display: ["Plus Jakarta Sans", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"]
+            }
+          }
+        }
+      };
+    </script>
+  </head>
+  <body class="bg-surface font-sans text-on-surface antialiased min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

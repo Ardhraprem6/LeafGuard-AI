@@ -1,0 +1,8 @@
+{
+  "temperature": 1.0528483311680796,
+  "conf_threshold": 0.45,
+  "high_conf_threshold": 0.75,
+  "entropy_threshold": 0.55,
+  "energy_threshold": -2.0908427238464355,
+  "mc_samples": 20
+}
